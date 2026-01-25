@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
         - name: grade-submission-api
-          image: ghcr.io/shubhangkalkar/kubernetes-ci-cd-pipeline-with-argocd:23e2017eceee298f7daa4b0280821c2584a40072
+          image: ghcr.io/shubhangkalkar/kubernetes-ci-cd-pipeline-with-argocd:cdcf25f40647dc128bb946567ec9f037312c4993
           ports:
             - containerPort: 3000
