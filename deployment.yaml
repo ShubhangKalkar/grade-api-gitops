@@ -4,6 +4,7 @@ metadata:
   name: grade-submission-api
   namespace: default
 spec:
+  revisionHistoryLimit: 1
   replicas: 1
   selector:
     matchLabels:
