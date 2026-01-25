@@ -13,29 +13,8 @@ spec:
       labels:
         app: grade-submission-api
     spec:
-      imagePullSecrets:
-      - name: ghcr-secret
       containers:
-      - name: grade-submission-api
-        image: ghcr.io/shubhangkalkar/kubernetes-ci-cd-pipeline-with-argocd:23b50bb5d766fb3b506e3d74b6917d10ad0d0edf
-        - containerPort: 3000
-        resources:
-          limits:
-            memory: "256Mi"
-            cpu: "500m"
-          requests:
-            memory: "128Mi"
-            cpu: "250m"
----
-apiVersion: v1
-kind: Service
-metadata:
-  name: grade-submission-api
-  namespace: default
-spec:
-  selector:
-    app: grade-submission-api
-  ports:
-  - port: 80
-    targetPort: 3000
-  type: ClusterIP
+        - name: grade-submission-api
+          image: ghcr.io/shubhangkalkar/kubernetes-ci-cd-pipeline-with-argocd:23b50bb5d766fb3b506e3d74b6917d10ad0d0edf
+          ports:
+            - containerPort: 3000
