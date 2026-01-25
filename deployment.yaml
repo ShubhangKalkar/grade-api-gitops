@@ -17,8 +17,7 @@ spec:
       - name: ghcr-secret
       containers:
       - name: grade-submission-api
-        image: ghcr.io/shubhangkalkar/kubernetes-ci-cd-pipeline-with-argocd:latest
-        ports:
+        image: ghcr.io/shubhangkalkar/kubernetes-ci-cd-pipeline-with-argocd:23b50bb5d766fb3b506e3d74b6917d10ad0d0edf
         - containerPort: 3000
         resources:
           limits:
